@@ -2,7 +2,7 @@
 //  Mis Juegos — Central launcher for all CodersPlug games
 // ================================================================
 
-const VERSION = '1.0';
+const VERSION = '1.1';
 const PLAY_STORAGE_KEY = 'phaserlab_daily_plays'; // shared across all CodersPlug games (same origin)
 const MAX_PLAYS_PER_DAY = 5;
 
@@ -12,7 +12,6 @@ const MAX_PLAYS_PER_DAY = 5;
 const GAMES = [
   { id: 'gardenDefense', name: 'Garden Defense',  icon: '🌻', url: 'https://codersplug.github.io/GardenDefense/',  bg: 'linear-gradient(160deg, #b8f0d8, #6ecf8a)' },
   { id: 'phaserLab',     name: 'Star Sprint',     icon: '⭐', url: 'https://codersplug.github.io/PhaserLab/',     bg: 'linear-gradient(160deg, #7aa8ea, #3a6bbf)' },
-  { id: 'queenEscape',   name: "Queen's Escape",  icon: '♛',  url: 'https://codersplug.github.io/QueenEscape/',   bg: 'linear-gradient(160deg, #6b4fc9, #2d1b69)' },
   { id: 'knightHop',     name: 'Pink Knight Hop', icon: '♞',  url: 'https://codersplug.github.io/KnightHop/',     bg: 'linear-gradient(160deg, #f8b4e8, #c878d8)' },
   { id: 'crackDelBarrio',name: 'Crack del Barrio',icon: '⚽', url: 'https://codersplug.github.io/CrackDelBarrio/',bg: 'linear-gradient(160deg, #3fae63, #1a7a3c)' },
 ];
