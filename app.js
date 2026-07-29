@@ -2,7 +2,7 @@
 //  Mis Juegos — Central launcher for all CodersPlug games
 // ================================================================
 
-const VERSION = '1.5';
+const VERSION = '1.6';
 const PLAY_STORAGE_KEY = 'phaserlab_daily_plays'; // shared across all CodersPlug games (same origin)
 const MAX_PLAYS_PER_DAY = 5;
 
@@ -16,6 +16,7 @@ const GAMES = [
   { id: 'caminoAReina',  name: 'Camino a Reina',  icon: '♛',  url: 'https://codersplug.github.io/CaminoAReina/',  bg: 'linear-gradient(160deg, #fff3d9, #dba85e)' },
   { id: 'tapChess',      name: 'Tap Chess',       icon: '✨', url: 'https://codersplug.github.io/TapChess/',      bg: 'linear-gradient(160deg, #7b6a9e, #2d1b4e)' },
   { id: 'miAvatar',      name: 'Mi Avatar',       icon: '👧', url: 'https://codersplug.github.io/CrackDelBarrio/',bg: 'linear-gradient(160deg, #9b8cff, #5b4fc7)' },
+  { id: 'marioColor',    name: 'Pinta Héroes',    icon: '🎨', url: 'https://codersplug.github.io/MarioColor/',    bg: 'linear-gradient(160deg, #5eb3f5, #1a3a6e)' },
 ];
 
 const DailyPlays = {
