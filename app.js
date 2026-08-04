@@ -2,13 +2,12 @@
 //  Mis Juegos — Central launcher for all CodersPlug games
 // ================================================================
 
-const VERSION = '1.6';
+const VERSION = '1.7';
 const PLAY_STORAGE_KEY = 'phaserlab_daily_plays'; // shared across all CodersPlug games (same origin)
 const MAX_PLAYS_PER_DAY = 5;
 
-// Every tile opens its game's live URL in a new tab. Each game independently
-// records against the shared daily-play counter when the player actually
-// presses that game's own Play button — the hub only displays remaining plays.
+// Tiles navigate in the SAME tab (no window.open). Each game has a 🏠 back-to-hub
+// control; each game still records against the shared daily-play counter on its own Play.
 const GAMES = [
   { id: 'gardenDefense', name: 'Garden Defense',  icon: '♚', url: 'https://codersplug.github.io/GardenDefense/',  bg: 'linear-gradient(160deg, #b8f0d8, #6ecf8a)' },
   { id: 'phaserLab',     name: 'Star Sprint',     icon: '♙', url: 'https://codersplug.github.io/PhaserLab/',     bg: 'linear-gradient(160deg, #7aa8ea, #3a6bbf)' },
@@ -75,7 +74,7 @@ function renderGrid(remaining) {
 
     tile.addEventListener('click', () => {
       if (locked) { showLimitOverlay(); return; }
-      window.open(game.url, '_blank');
+      window.location.href = game.url;
     });
 
     grid.appendChild(tile);
